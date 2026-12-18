@@ -12,8 +12,19 @@ To write a Python program that creates a **Student** class with a **default cons
 
 ## 🧾 Program
 
-Add code here
+```
+   class Student:
+        def __init__(self,name):
+            self.a = name
+        def show(self):
+            print(f"Welcome {self.a}")
+    name = input("Enter the name of the student : ")
+    s = Student(name)
+    s.show()
+```
 
 ## Output
+<img width="1918" height="527" alt="image" src="https://github.com/user-attachments/assets/ac9a2f45-8427-489e-a5c1-b0dfa4ed5590" />
 
 ## Result
+The program has been executed successfully
